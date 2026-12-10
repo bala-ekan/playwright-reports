@@ -1,0 +1,2 @@
+{"context":{"project":"qa-api","retry":0,"testId":"5e30fba3e632127e9099-dc7c0f3c6b5a4f1f0e32","worker":1},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-10T22:30:49.108Z"}
+{"context":{"project":"qa-api","retry":0,"testId":"5e30fba3e632127e9099-dc7c0f3c6b5a4f1f0e32","worker":1},"event":"test.finished","level":"info","message":"test.finished","metadata":{"errors":0,"expectedStatus":"skipped","status":"skipped"},"timestamp":"2026-12-10T22:30:49.134Z"}
