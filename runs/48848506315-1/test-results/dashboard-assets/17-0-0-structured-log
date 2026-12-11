@@ -1,0 +1,2 @@
+{"context":{"project":"int-chromium","retry":0,"testId":"c8dce8dcabc380db06d2-73e2492705b1c0be935b","worker":2},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-11T18:38:12.317Z"}
+{"context":{"project":"int-chromium","retry":0,"testId":"c8dce8dcabc380db06d2-73e2492705b1c0be935b","worker":2},"event":"test.finished","level":"info","message":"test.finished","metadata":{"errors":0,"expectedStatus":"skipped","status":"skipped"},"timestamp":"2026-12-11T18:38:12.335Z"}

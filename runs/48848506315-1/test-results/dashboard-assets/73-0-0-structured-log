@@ -1,0 +1,2 @@
+{"context":{"project":"qa-webkit","retry":0,"testId":"c8dce8dcabc380db06d2-c6f4f0b6683f30d66ced","worker":2},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-11T18:36:57.800Z"}
+{"context":{"project":"qa-webkit","retry":0,"testId":"c8dce8dcabc380db06d2-c6f4f0b6683f30d66ced","worker":2},"event":"test.finished","level":"info","message":"test.finished","metadata":{"errors":0,"expectedStatus":"skipped","status":"skipped"},"timestamp":"2026-12-11T18:36:57.865Z"}
