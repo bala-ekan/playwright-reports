@@ -1,0 +1,2598 @@
+<testsuites id="" name="" tests="76" failures="4" skipped="10" errors="13" time="360.69209399414063">
+<testsuite name="api/account.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-api" tests="2" failures="0" skipped="2" time="0.088" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-api" tests="9" failures="0" skipped="0" time="2.545" errors="0">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="0.361">
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="0.259">
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="0.368">
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.151">
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.28">
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="0.139">
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.333">
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.355">
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="0.299">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="8.676" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="6.92">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="1.756">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-chromium" tests="4" failures="0" skipped="0" time="13.085" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="2.742">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="4.591">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="3.508">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="2.244">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-chromium" tests="1" failures="0" skipped="1" time="0.018" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="3.554" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="2.022">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.532">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="25.536" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="18.401">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="7.135">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-firefox" tests="4" failures="0" skipped="0" time="32.386" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="9.063">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="10.015">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="7.769">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="5.539">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-firefox" tests="1" failures="0" skipped="1" time="0.06" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="10.144" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="6.708">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="3.436">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="56.679" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="48.536">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="8.143">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-webkit" tests="4" failures="0" skipped="0" time="60.279" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="12.512">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="20.071">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="17.058">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="10.638">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-webkit" tests="1" failures="0" skipped="1" time="0.466" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="26.414" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="16.567">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="9.847">
+</testcase>
+</testsuite>
+<testsuite name="api/account.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-api" tests="2" failures="0" skipped="2" time="0.076" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-api" tests="9" failures="0" skipped="0" time="8.774" errors="9">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="0.968">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/1e2bb5b7b72dd403a498df13db8a23a523c0946c.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4ae99912c35e49a34d73e66557ef7607cb32a9a0.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6fc3fc9357ee4e897dc82d61ec6331c45ced8692.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6d8d2e096624f2ef53232d676d9a35160bef6b9f.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/e9554f6a8aadde43fc04f885af17a5d357f65108.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/494a41a02d5bd536b537ee8e3a75093e77b56f0c.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=9999dc16-cf9a-41d4-8df2-53c72f749752; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:4:3 › Catalogue API contracts › products have unique IDs and include the reference product @regression @smoke 
+
+    ApiError: API decode failure; request=9999dc16-cf9a-41d4-8df2-53c72f749752; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:8:28
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-45161885ebf7fc85aa29","worker":2},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:46.979Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-45161...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/1e2bb5b7b72dd403a498df13db8a23a523c0946c.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/4ae99912c35e49a34d73e66557ef7607cb32a9a0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/4ae99912c35e49a34d73e66557ef7607cb32a9a0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=acf21fa3-d177-4a20-b6cd-775794872422; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:8:28
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-45161885ebf7fc85aa29","worker":4},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:48.542Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-45161...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/6fc3fc9357ee4e897dc82d61ec6331c45ced8692.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/6d8d2e096624f2ef53232d676d9a35160bef6b9f.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/6d8d2e096624f2ef53232d676d9a35160bef6b9f.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=fb7c19b2-0690-4b8c-8f66-4625f40d4470; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:8:28
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-45161885ebf7fc85aa29","worker":7},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:49.853Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-45161...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/e9554f6a8aadde43fc04f885af17a5d357f65108.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/494a41a02d5bd536b537ee8e3a75093e77b56f0c.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/494a41a02d5bd536b537ee8e3a75093e77b56f0c.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="1.091">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/437df86b05996cbe0f38d40af178931b6be58cb8.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/760c8b4e643b25388e9dfadbb36b7762fbb067a2.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/69ba62bad67e50ce2e4c195a942b64890d285a1f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bd34399814efddb6a252d5bd25515bea64d28771.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f3afccae0d052c34a5a6bc3b83d99e66a23be592.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8afd6c58dfdfda1857bc8dc7f3af2ddc2a4b7aee.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=b23233e4-aecb-48db-b069-16ea92277671; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:14:3 › Catalogue API contracts › brands are available @regression @smoke 
+
+    ApiError: API decode failure; request=b23233e4-aecb-48db-b069-16ea92277671; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:15:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-2a8a2810a94a4ecf4da0","worker":0},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:46.684Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-2a8a2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/437df86b05996cbe0f38d40af178931b6be58cb8.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/760c8b4e643b25388e9dfadbb36b7762fbb067a2.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/760c8b4e643b25388e9dfadbb36b7762fbb067a2.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=67ccb450-6520-402d-9f85-a96de273bbe6; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:15:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-2a8a2810a94a4ecf4da0","worker":3},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:47.818Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-2a8a2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/69ba62bad67e50ce2e4c195a942b64890d285a1f.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bd34399814efddb6a252d5bd25515bea64d28771.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/bd34399814efddb6a252d5bd25515bea64d28771.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=2ff37a84-5b55-4100-894f-8525bfbdadba; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:15:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-2a8a2810a94a4ecf4da0","worker":6},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:49.325Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-2a8a2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/f3afccae0d052c34a5a6bc3b83d99e66a23be592.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/8afd6c58dfdfda1857bc8dc7f3af2ddc2a4b7aee.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/8afd6c58dfdfda1857bc8dc7f3af2ddc2a4b7aee.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="1.077">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/9000934450713ee63151943b2e411bcfb366eda7.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/715742e7044735ef231a595cd42f6118d81ee347.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0464c83e36c6ee4857e74ae501708fe4c88c6b17.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/fac8020789a4672ef9b43b9595f31e531af7a2f5.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ace952cd97ce6820424c3bbb38bed62f991d496b.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8fc61099f812d9829489814724259a1361b80e01.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=297f7ce4-695b-4394-96c2-c35d844b3ba1; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:17:3 › Catalogue API contracts › search returns matching products @regression 
+
+    ApiError: API decode failure; request=297f7ce4-695b-4394-96c2-c35d844b3ba1; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:18:26
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-520597c7d07e4953661a","worker":1},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:47.049Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-52059...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/9000934450713ee63151943b2e411bcfb366eda7.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/715742e7044735ef231a595cd42f6118d81ee347.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/715742e7044735ef231a595cd42f6118d81ee347.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=34b5c088-a53a-4488-ba7c-e7ead67d7e2e; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:18:26
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-520597c7d07e4953661a","worker":5},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:48.641Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-52059...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/0464c83e36c6ee4857e74ae501708fe4c88c6b17.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/fac8020789a4672ef9b43b9595f31e531af7a2f5.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/fac8020789a4672ef9b43b9595f31e531af7a2f5.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=e861aca4-ca7b-4654-9fcf-626b2514ca81; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:18:26
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-520597c7d07e4953661a","worker":8},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:50.005Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-52059...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/ace952cd97ce6820424c3bbb38bed62f991d496b.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/8fc61099f812d9829489814724259a1361b80e01.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/8fc61099f812d9829489814724259a1361b80e01.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.984">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/77ee1c71e913408890b281532df3b5935c7a9e9f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/eaf8da9073424f980f461ecc314dbe6748937038.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/21d0aec2dd34eaff29204e3f6c5198b5afa4ef1e.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b8de979bfb34268eb50f8be93f3f9db3f7f2d3ca.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/fb9c9d3ae7ec057b50fef91dfa3243fb15fdf079.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9b4a649623b97468619af79b7fc5504689003600.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=f869e223-51c0-49be-b158-b3821724a3a0; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:26:3 › Catalogue API contracts › search without a term returns application code 400 @regression 
+
+    ApiError: API decode failure; request=f869e223-51c0-49be-b158-b3821724a3a0; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:29:20
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-8fed216c4808477a6492","worker":9},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:50.814Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-8fed2...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/77ee1c71e913408890b281532df3b5935c7a9e9f.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/eaf8da9073424f980f461ecc314dbe6748937038.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/eaf8da9073424f980f461ecc314dbe6748937038.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=fb04cbe8-56e5-4ad9-9141-48a2143cd00b; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:29:20
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-8fed216c4808477a6492","worker":12},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:52.209Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-8fed...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/21d0aec2dd34eaff29204e3f6c5198b5afa4ef1e.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b8de979bfb34268eb50f8be93f3f9db3f7f2d3ca.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/b8de979bfb34268eb50f8be93f3f9db3f7f2d3ca.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=d75206d9-0496-455e-8d65-e97de8def0f9; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:29:20
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-8fed216c4808477a6492","worker":15},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:53.828Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-8fed...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/fb9c9d3ae7ec057b50fef91dfa3243fb15fdf079.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9b4a649623b97468619af79b7fc5504689003600.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/9b4a649623b97468619af79b7fc5504689003600.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.929">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/aeb32ec050e013247161a721d3f3ed6a4972cc5b.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/75460601d3d35f8f08f32bce5a43581e1374bfc1.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b3019890eb959060d41148da36363740af254a73.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ac8a5694282ecf2635c2a3f8e33201729a35a54c.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/14d1271f8727aba648086b00e7701dde4b7cdd09.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c1f277f3e727dd943cfa81499c4f87fe51bb28b4.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=8067003c-559e-470f-8d2e-6944e99636e3; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:33:3 › Catalogue API contracts › unsupported product method returns application code 405 @regression 
+
+    ApiError: API decode failure; request=8067003c-559e-470f-8d2e-6944e99636e3; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:36:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-7faa6fb5b4701318f812","worker":10},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:51.168Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-7faa...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/aeb32ec050e013247161a721d3f3ed6a4972cc5b.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/75460601d3d35f8f08f32bce5a43581e1374bfc1.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/75460601d3d35f8f08f32bce5a43581e1374bfc1.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=e4467e43-5937-4ebf-9c53-df2e2df46196; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:36:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-7faa6fb5b4701318f812","worker":13},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:52.670Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-7faa...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/b3019890eb959060d41148da36363740af254a73.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ac8a5694282ecf2635c2a3f8e33201729a35a54c.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/ac8a5694282ecf2635c2a3f8e33201729a35a54c.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=3ed59927-74ef-4100-8bfa-b7d1a73ea013; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:36:13
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-7faa6fb5b4701318f812","worker":16},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:54.093Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-7faa...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/14d1271f8727aba648086b00e7701dde4b7cdd09.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c1f277f3e727dd943cfa81499c4f87fe51bb28b4.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/c1f277f3e727dd943cfa81499c4f87fe51bb28b4.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="1.19">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/3a0fd5d1b1da5ad6cd25c04b026ac4a492f5c1f3.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f4bfc4aec1bc3e01ca84093d5095c2323884e818.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/afb85b7445c62cdc7bd274f0a65393d96e132957.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/86016e79a0e058907dde7f7401e1cd56f1f15c9e.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2932c880655c166fceb45b5b69979a064faa8222.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b9574b89dd990fb864bbc1d1df35f6fe1d29c2e0.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=11f41c33-0b3b-4ca7-bb17-d081559a6e99; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:40:3 › Catalogue API contracts › login without email returns application code 400 @regression 
+
+    ApiError: API decode failure; request=11f41c33-0b3b-4ca7-bb17-d081559a6e99; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:44:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-e3bc6dec2aabc2687ba5","worker":11},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:51.656Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-e3bc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/3a0fd5d1b1da5ad6cd25c04b026ac4a492f5c1f3.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f4bfc4aec1bc3e01ca84093d5095c2323884e818.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f4bfc4aec1bc3e01ca84093d5095c2323884e818.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=a3bb047e-38be-44bf-8ace-c7d2654929aa; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:44:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-e3bc6dec2aabc2687ba5","worker":14},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:53.096Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-e3bc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/afb85b7445c62cdc7bd274f0a65393d96e132957.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/86016e79a0e058907dde7f7401e1cd56f1f15c9e.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/86016e79a0e058907dde7f7401e1cd56f1f15c9e.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=5c90099f-ad66-49fd-96f0-7fb97787aa18; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:44:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-e3bc6dec2aabc2687ba5","worker":17},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:54.551Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-e3bc...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/2932c880655c166fceb45b5b69979a064faa8222.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b9574b89dd990fb864bbc1d1df35f6fe1d29c2e0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/b9574b89dd990fb864bbc1d1df35f6fe1d29c2e0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.877">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/8dfb8f962e90e11d77e5da0fb79c20488425c06a.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8ce12b8f255a8de15c5c2b9acb6763ad4b1a17a4.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7cf381aadfa60ef06943712e21074dd6514de190.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5ae7cc0fa513c865115b3cae63f35c0fffef93a7.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2410ee8ef31538cd55a3c4390998a476b06cbcbf.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/e0326507a6b076f4e1a777dddde6b1f4e57608a0.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=7858ba5f-a74a-4517-8201-aa3e936fbace; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:48:3 › Catalogue API contracts › login without password returns application code 400 @regression 
+
+    ApiError: API decode failure; request=7858ba5f-a74a-4517-8201-aa3e936fbace; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:52:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-06b1277cda7c48c5769e","worker":18},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:55.206Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-06b1...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/8dfb8f962e90e11d77e5da0fb79c20488425c06a.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/8ce12b8f255a8de15c5c2b9acb6763ad4b1a17a4.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/8ce12b8f255a8de15c5c2b9acb6763ad4b1a17a4.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=33859f8f-da6f-478b-8401-bba8a63d4056; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:52:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-06b1277cda7c48c5769e","worker":21},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:56.668Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-06b1...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/7cf381aadfa60ef06943712e21074dd6514de190.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5ae7cc0fa513c865115b3cae63f35c0fffef93a7.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/5ae7cc0fa513c865115b3cae63f35c0fffef93a7.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=b73646d5-5952-4941-bcc1-3b39c53e87da; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:52:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-06b1277cda7c48c5769e","worker":24},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:58.123Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-06b1...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/2410ee8ef31538cd55a3c4390998a476b06cbcbf.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/e0326507a6b076f4e1a777dddde6b1f4e57608a0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/e0326507a6b076f4e1a777dddde6b1f4e57608a0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.71">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/0591068614c97af4d618cdb3a867fa0deb860ff2.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4ab9fd13097545bd9f043e500edcb7f29b214663.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c9d37c98138f79731fdda406490bfbaaf915aace.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7b90c3c0f1959801dcdffab7b03a6b7898cf5ae2.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ce653a9fadd055ab274ef78b8b3a9cf606a591b3.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a7be0b8b9292984851439d18d9c7338c473d8cc5.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=cace3345-8bc0-4f79-ab52-d640a836ced0; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:56:3 › Catalogue API contracts › login with unknown credentials returns application code 404 @regression 
+
+    ApiError: API decode failure; request=cace3345-8bc0-4f79-ab52-d640a836ced0; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:61:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-c1eaaf6b1fd7b76c419d","worker":19},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:55.379Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-c1ea...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/0591068614c97af4d618cdb3a867fa0deb860ff2.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/4ab9fd13097545bd9f043e500edcb7f29b214663.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/4ab9fd13097545bd9f043e500edcb7f29b214663.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=72d6e0b0-5e28-45d3-be5a-61dd42e4c294; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:61:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-c1eaaf6b1fd7b76c419d","worker":22},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:56.732Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-c1ea...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/c9d37c98138f79731fdda406490bfbaaf915aace.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7b90c3c0f1959801dcdffab7b03a6b7898cf5ae2.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/7b90c3c0f1959801dcdffab7b03a6b7898cf5ae2.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=eda4e5ee-4629-4878-9da5-88ab39adc966; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:61:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-c1eaaf6b1fd7b76c419d","worker":25},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:58.127Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-c1ea...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/ce653a9fadd055ab274ef78b8b3a9cf606a591b3.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a7be0b8b9292984851439d18d9c7338c473d8cc5.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/a7be0b8b9292984851439d18d9c7338c473d8cc5.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="0.948">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/657aa9cde8db1c4c190cede3c2cef5974b252be8.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a1e53ba0ef1fa17922132537505a50450c7d8c9c.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6ff94f63f1e421156bfbafc436503a04fd5e1bab.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d1284d5f0f088d3eac5dbfa7a4dbc65ae48b3c74.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ac12d9a4fd8d148f0bddcd9ea83616ba030a3e5e.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/972390c6d386fc7def7d4ef96d812de669f093d0.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=a1a2e3d6-57a2-4ce2-b476-6c95a9648b6b; HTTP=200" type="ApiError">
+<![CDATA[  [qa-api] › api/catalog.spec.ts:64:3 › Catalogue API contracts › unknown product search returns an empty collection @regression 
+
+    ApiError: API decode failure; request=a1a2e3d6-57a2-4ce2-b476-6c95a9648b6b; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:69:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-836b9e7dd83542d10362","worker":20},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:56.153Z"}
+    {"context":{"project":"qa-api","retry":0,"testId":"aba51760a54b8829c7a1-836b...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/657aa9cde8db1c4c190cede3c2cef5974b252be8.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a1e53ba0ef1fa17922132537505a50450c7d8c9c.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/a1e53ba0ef1fa17922132537505a50450c7d8c9c.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=dff4b61f-5e78-492f-921c-2862d65834a9; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:69:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-836b9e7dd83542d10362","worker":23},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:57.665Z"}
+    {"context":{"project":"qa-api","retry":1,"testId":"aba51760a54b8829c7a1-836b...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/6ff94f63f1e421156bfbafc436503a04fd5e1bab.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/d1284d5f0f088d3eac5dbfa7a4dbc65ae48b3c74.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/d1284d5f0f088d3eac5dbfa7a4dbc65ae48b3c74.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=2e9c30c3-ebbd-4d73-a63a-75376ce80885; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/api/catalog.spec.ts:69:8
+
+    attachment #1: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-836b9e7dd83542d10362","worker":26},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:39:58.744Z"}
+    {"context":{"project":"qa-api","retry":2,"testId":"aba51760a54b8829c7a1-836b...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/ac12d9a4fd8d148f0bddcd9ea83616ba030a3e5e.md
+
+    attachment #3: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/972390c6d386fc7def7d4ef96d812de669f093d0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/972390c6d386fc7def7d4ef96d812de669f093d0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="10.025" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="6.651">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="3.374">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-chromium" tests="4" failures="0" skipped="0" time="15.784" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="4.594">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="4.526">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="4.133">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="2.531">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-chromium" tests="1" failures="0" skipped="1" time="0.046" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="3.358" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="2.18">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.178">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="23.645" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="16.077">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="7.568">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-firefox" tests="4" failures="0" skipped="0" time="30.866" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="7.651">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="9.662">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="8.634">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="4.919">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-firefox" tests="1" failures="0" skipped="1" time="0.047" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="10.208" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="6.209">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="3.999">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-webkit" tests="2" failures="1" skipped="0" time="93.383" errors="1">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="53.541">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/78ff968155f805271892325b23993e0115d461da.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7a67fbafdfd660ceced241aa2b47db0a38a82409.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b48aad0ecb602cd2c67484999c94c93e867f6829.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f928382dee17d8a10e81ecf97f18855985c3e734.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/e10a2d1368aac956cb6d3aecaf5cd7fb6b26df24.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/80b99b1ae6641b7d7c3fd44cd74625108e02ef1d.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/284677402acdd8cd6bfdb7c26d0fe4ca81001966.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c4edbe3db59a17406adc69fa091f1467a8efc25b.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/87f504e87c9207f785f3181b315171f43f39af63.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7408184cdf158c4274a6ccc7e3176c672ab29052.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/378991d988b03843f458bfdab05c275b5f222938.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/920b3968030b4e25b67f4fbe77c968c7b68ab7a0.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/cart.spec.ts:3:1 › add quantity and remove from isolated cart @smoke @regression › Fill quantity 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/78ff968155f805271892325b23993e0115d461da.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7a67fbafdfd660ceced241aa2b47db0a38a82409.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":0},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:21.732Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/b48aad0ecb602cd2c67484999c94c93e867f6829.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f928382dee17d8a10e81ecf97f18855985c3e734.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f928382dee17d8a10e81ecf97f18855985c3e734.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/e10a2d1368aac956cb6d3aecaf5cd7fb6b26df24.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/80b99b1ae6641b7d7c3fd44cd74625108e02ef1d.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":5},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:44.250Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/284677402acdd8cd6bfdb7c26d0fe4ca81001966.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c4edbe3db59a17406adc69fa091f1467a8efc25b.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/c4edbe3db59a17406adc69fa091f1467a8efc25b.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/87f504e87c9207f785f3181b315171f43f39af63.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7408184cdf158c4274a6ccc7e3176c672ab29052.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":8},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:01.069Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/378991d988b03843f458bfdab05c275b5f222938.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/920b3968030b4e25b67f4fbe77c968c7b68ab7a0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/920b3968030b4e25b67f4fbe77c968c7b68ab7a0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="39.842">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/53692a34b2f16a9c6ca6eff789d1ba330d135642.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f957aa694c3f4001d4aa21b7bc8cfa78871f8414.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6878cec84e5e268295368f95e662d72eeafff9c0.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f264263a911b42886d49df5c46a7c4d5d55cdb54.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/448f07051a5b90ad69f24ededf7fbad0bd1eea6f.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/1dad91fbcd44b4e842701eb0df83e82990dc2be6.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c3c57549ea3b472caa8afb08a41f606591ac2ed1.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/42a3282153f0a4c61b6c06ec34666478ca90503e.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6951f614b27efd27d1fba126b00e88442b515837.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c515a01962cc158983ce1feb764fecb15af43173.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/96c571d33b2e8f1a531c464690cb2812b7e7d4f5.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/af59814a5b63e7c85c3f26370e81e44d4d5cbd22.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/cart.spec.ts:19:1 › a fresh browser context starts with an empty cart ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/53692a34b2f16a9c6ca6eff789d1ba330d135642.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f957aa694c3f4001d4aa21b7bc8cfa78871f8414.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":1},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:21.509Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/6878cec84e5e268295368f95e662d72eeafff9c0.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f264263a911b42886d49df5c46a7c4d5d55cdb54.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f264263a911b42886d49df5c46a7c4d5d55cdb54.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+        - waiting for "https://automationexercise.com/view_cart" navigation to finish...
+        - navigated to "https://automationexercise.com/view_cart"
+        - waiting for "https://automationexercise.com/view_cart" navigation to finish...
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/448f07051a5b90ad69f24ededf7fbad0bd1eea6f.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/1dad91fbcd44b4e842701eb0df83e82990dc2be6.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":4},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:39.878Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/c3c57549ea3b472caa8afb08a41f606591ac2ed1.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/42a3282153f0a4c61b6c06ec34666478ca90503e.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/42a3282153f0a4c61b6c06ec34666478ca90503e.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+        2 × waiting for "https://automationexercise.com/view_cart" navigation to finish...
+          - navigated to "https://automationexercise.com/view_cart"
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/6951f614b27efd27d1fba126b00e88442b515837.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c515a01962cc158983ce1feb764fecb15af43173.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":7},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:52.946Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/96c571d33b2e8f1a531c464690cb2812b7e7d4f5.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/af59814a5b63e7c85c3f26370e81e44d4d5cbd22.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/af59814a5b63e7c85c3f26370e81e44d4d5cbd22.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-webkit" tests="4" failures="1" skipped="0" time="143.783" errors="3">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="39.728">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/5392528a09637b2b30187a95f576a7533c34f16b.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/14dc3ddee5a384e668db40cd4a0f4f2ec8febcfe.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d5ba2c0c69549de4809f274324089c770f0ae459.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/86347d73f8e3ebd8a06d88f1aa5b05661ae6aea2.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c34ef7a80b12aa7912edcbb8fb7dc3a98f937be8.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/889ae673879bb4aadd72667c6d6738d229de30fa.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/1b55867a08f17453752a23f1c1f85d0fa56ccaac.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/362b0ec53d029837ab51d298ffce7a213d08f762.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5651ef34f4f71e86bba2115ac38f3b4a13f830af.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/52246dd1e6a71e07897be9583079fa36eb4e2dce.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bf3538f0ede19a2a58533f11c05f0d7c4e754914.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/954bc808cf11fc65517346cc21bfa862b34a8d01.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:3:1 › product catalogue is visible @smoke @regression ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5392528a09637b2b30187a95f576a7533c34f16b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/14dc3ddee5a384e668db40cd4a0f4f2ec8febcfe.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":2},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:21.949Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/d5ba2c0c69549de4809f274324089c770f0ae459.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/86347d73f8e3ebd8a06d88f1aa5b05661ae6aea2.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/86347d73f8e3ebd8a06d88f1aa5b05661ae6aea2.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c34ef7a80b12aa7912edcbb8fb7dc3a98f937be8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/889ae673879bb4aadd72667c6d6738d229de30fa.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":3},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:39.819Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/1b55867a08f17453752a23f1c1f85d0fa56ccaac.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/362b0ec53d029837ab51d298ffce7a213d08f762.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/362b0ec53d029837ab51d298ffce7a213d08f762.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5651ef34f4f71e86bba2115ac38f3b4a13f830af.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/52246dd1e6a71e07897be9583079fa36eb4e2dce.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":6},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:41:52.456Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/bf3538f0ede19a2a58533f11c05f0d7c4e754914.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/954bc808cf11fc65517346cc21bfa862b34a8d01.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/954bc808cf11fc65517346cc21bfa862b34a8d01.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="50.874">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/2d2f72a7d3ea923da2f25b92da9f2fa6c9f87be2.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/634e0753a065d7c1fbb4d298d4058fcab5185fa8.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0ec24490739d2470126f298380ff3418a87f8ed0.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f4283b4c8100e501c9c8a570a3558e964dcf9f63.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ca386824d3b108a61682f780bc1639df948823ad.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bc337dc0ac00d0c19ec04bc567f2a8813a52cb45.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bb83fa8b76675067311120cd7b82f72d1d3a57bc.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d2a47812394df91a73591d1a2cc7c9709afe10c4.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ebdaea8bda3d4451821e0ec25dc441dd0160a922.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/87cde5607a28e132902143099139c5b883755fcd.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2a439aded07865f0dd125e2de55e5d3eadcd7476.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/fc0f5ff27681c0009e0eb7b09a34a3de04d713a0.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:10:1 › search returns matching products @smoke @regression › Fill product search 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        2 × waiting for "https://automationexercise.com/products" navigation to finish...
+          - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2d2f72a7d3ea923da2f25b92da9f2fa6c9f87be2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/634e0753a065d7c1fbb4d298d4058fcab5185fa8.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":9},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:05.308Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/0ec24490739d2470126f298380ff3418a87f8ed0.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f4283b4c8100e501c9c8a570a3558e964dcf9f63.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f4283b4c8100e501c9c8a570a3558e964dcf9f63.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ca386824d3b108a61682f780bc1639df948823ad.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bc337dc0ac00d0c19ec04bc567f2a8813a52cb45.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":15},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:24.224Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/bb83fa8b76675067311120cd7b82f72d1d3a57bc.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/d2a47812394df91a73591d1a2cc7c9709afe10c4.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/d2a47812394df91a73591d1a2cc7c9709afe10c4.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ebdaea8bda3d4451821e0ec25dc441dd0160a922.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/87cde5607a28e132902143099139c5b883755fcd.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":18},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:41.934Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/2a439aded07865f0dd125e2de55e5d3eadcd7476.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/fc0f5ff27681c0009e0eb7b09a34a3de04d713a0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/fc0f5ff27681c0009e0eb7b09a34a3de04d713a0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="50.971">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/0bb2a0461c40d749de68e8d73dd22727c795f8b5.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2db038308a3fe19e84d4f8e7926cdeed62315d49.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5a32db4d3fc50a94994e82d9e089153bfd2726b1.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/658825401dd67b4b84d9a2fe00392e66f25c7fb4.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8e1baf44fdc7094947b1271314e34aa309b1d5c8.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f7eb9f5c54dcb7486aa1d93447c056ecdabcc01a.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/311aed2101dfab52e9b68fa86070ebe5d29cc1d2.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/1efa4dbf0518b3bf0105f2275835f7661fbf8b48.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/09be587d220737fed81b99f0014afff8605a3736.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f233a91d28cd4392f8efb75e3ab293fd9f8abb3a.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3a20d16d181d21e981fb8b9983cdae3e50e19f3f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/99937837a56e6847ee47197c4e0143c6bc9d6d5f.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:17:1 › search with no matching product returns no results › Fill product search 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        2 × waiting for "https://automationexercise.com/products" navigation to finish...
+          - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/0bb2a0461c40d749de68e8d73dd22727c795f8b5.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2db038308a3fe19e84d4f8e7926cdeed62315d49.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":10},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:05.707Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/5a32db4d3fc50a94994e82d9e089153bfd2726b1.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/658825401dd67b4b84d9a2fe00392e66f25c7fb4.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/658825401dd67b4b84d9a2fe00392e66f25c7fb4.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/8e1baf44fdc7094947b1271314e34aa309b1d5c8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f7eb9f5c54dcb7486aa1d93447c056ecdabcc01a.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":16},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:24.757Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/311aed2101dfab52e9b68fa86070ebe5d29cc1d2.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/1efa4dbf0518b3bf0105f2275835f7661fbf8b48.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/1efa4dbf0518b3bf0105f2275835f7661fbf8b48.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/09be587d220737fed81b99f0014afff8605a3736.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f233a91d28cd4392f8efb75e3ab293fd9f8abb3a.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":19},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:42.691Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/3a20d16d181d21e981fb8b9983cdae3e50e19f3f.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/99937837a56e6847ee47197c4e0143c6bc9d6d5f.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/99937837a56e6847ee47197c4e0143c6bc9d6d5f.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="2.21">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/9c315a4637e0a677c10dc5970be3c742a168d168.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9e7f30a64d4f8647f26126a6bbcd4aac6e143560.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/df90909b9a365f8117103dc2164a50b334e157ce.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bb562b2181dc9cb542c5b2b4bfcd4db373dc6080.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3ce452b6eccd676f4268d8e65d516f63bbe8ec70.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7f8073b0bcd827c119db200b3856e4c55b759bfd.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2965e92e981c44d0b3579bba007e6a62f653459f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2d88242dff1f8073c4e7f8105e89c333255218d5.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8244e45569694af1ee0c4febd9c43c010f6efd86.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/595f47059cb7f8233bab2b26f55cc49d32d671a3.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a043916937863a6322c63d46670523289c1ae1dc.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5b0d9e2fc498aad9ecda60ea449a06294b99d6d5.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=adb93dca-1166-48ef-b099-c9dac76f5984; HTTP=200" type="ApiError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:24:1 › UI product name agrees with API @regression ──────────────
+
+    ApiError: API decode failure; request=adb93dca-1166-48ef-b099-c9dac76f5984; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9c315a4637e0a677c10dc5970be3c742a168d168.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9e7f30a64d4f8647f26126a6bbcd4aac6e143560.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":11},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:17.903Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/df90909b9a365f8117103dc2164a50b334e157ce.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bb562b2181dc9cb542c5b2b4bfcd4db373dc6080.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/bb562b2181dc9cb542c5b2b4bfcd4db373dc6080.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=21c37215-ae9e-4c13-bbda-61a17ee80be8; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/3ce452b6eccd676f4268d8e65d516f63bbe8ec70.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7f8073b0bcd827c119db200b3856e4c55b759bfd.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":12},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:19.233Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/2965e92e981c44d0b3579bba007e6a62f653459f.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2d88242dff1f8073c4e7f8105e89c333255218d5.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/2d88242dff1f8073c4e7f8105e89c333255218d5.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=a8a8fb10-8787-4497-977f-3b3005665ea2; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/8244e45569694af1ee0c4febd9c43c010f6efd86.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/595f47059cb7f8233bab2b26f55cc49d32d671a3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":13},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:20.526Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/a043916937863a6322c63d46670523289c1ae1dc.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5b0d9e2fc498aad9ecda60ea449a06294b99d6d5.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/5b0d9e2fc498aad9ecda60ea449a06294b99d6d5.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-webkit" tests="1" failures="0" skipped="1" time="0.03" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-18T08:46:10.050Z" hostname="qa-webkit" tests="2" failures="2" skipped="0" time="66.391" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="33.637">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/d4abd5c241770681d3937f91b98ea52a3e6da8e8.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2a0a280e06a94f794c4e79b0bfef0694af2fdb68.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3367fcab379b6c0a1a7dbe912bda39f198210815.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a1b517f280fa990c84111802375791572d3017e0.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bd50a80925ed514b9d11d7198363f1bdcc8d7f8d.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/05d526951fa29e32312f700576c1edc4a89b3aa3.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9984863255515ae0e2ae7843ee13a47ae7b50abe.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f2fc53a64f88b0c559a0e6b2de8940d94d01648a.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a084fd6faf98dc1d07c3a5978ff1f40afb624848.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/71fff3e4d59e4adf4fccb9c5c8b62de78f97e84e.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4b7930deb56ec8a6ed663c2a49c1e41cb57da66f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/68dd10e78006987f06c2c2aaf2881a1ba8ff98bd.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/login.spec.ts:3:3 › Authentication › rejects unknown credentials @regression @smoke › Arrange: open the sign-in form 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/d4abd5c241770681d3937f91b98ea52a3e6da8e8.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2a0a280e06a94f794c4e79b0bfef0694af2fdb68.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":14},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:22.153Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/3367fcab379b6c0a1a7dbe912bda39f198210815.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a1b517f280fa990c84111802375791572d3017e0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/a1b517f280fa990c84111802375791572d3017e0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+        - waiting for "https://automationexercise.com/login" navigation to finish...
+        - navigated to "https://automationexercise.com/login"
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bd50a80925ed514b9d11d7198363f1bdcc8d7f8d.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/05d526951fa29e32312f700576c1edc4a89b3aa3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":17},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:34.355Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/9984863255515ae0e2ae7843ee13a47ae7b50abe.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f2fc53a64f88b0c559a0e6b2de8940d94d01648a.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f2fc53a64f88b0c559a0e6b2de8940d94d01648a.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+        - waiting for navigation to finish...
+        - navigated to "https://automationexercise.com/login"
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a084fd6faf98dc1d07c3a5978ff1f40afb624848.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/71fff3e4d59e4adf4fccb9c5c8b62de78f97e84e.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":20},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:46.090Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/4b7930deb56ec8a6ed663c2a49c1e41cb57da66f.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/68dd10e78006987f06c2c2aaf2881a1ba8ff98bd.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/68dd10e78006987f06c2c2aaf2881a1ba8ff98bd.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="32.754">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/23b50b421cf77ca8fc38f47ee1213079157ad1b6.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2e6afa6738d10fbd89095f1b985b7a41f801d5ca.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7f5d18135fc51012b249eb3852c19f6595f118ab.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a8efe5af6816de3fbde475fd7d4f2f187da25337.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/dd722369927fea9653441d479189ec4fd68864a5.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d8079320f4582adca9a1fa50d6ebbe4ff1428053.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9f3df80a2cf5fc37a3ee2c2d5c11ebc86c540178.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f5b6198541fac48e3f4b5abce6e4bf99a749c1f7.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/410e563da085e88390fa1bda55d0dd1d4ca664c2.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ef440ad9d2b1fa125cf24d232ea803589f6573e9.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b8bbf075af13936fd9923ea6c749a2dec83641cd.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5feca0c6b21545cb850e20df0eb98df4a6bee3d9.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveAttribute(expected) failed" type="expect.toHaveAttribute">
+<![CDATA[  [qa-webkit] › ui/login.spec.ts:26:3 › Authentication › masks the password input @regression ──────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/23b50b421cf77ca8fc38f47ee1213079157ad1b6.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2e6afa6738d10fbd89095f1b985b7a41f801d5ca.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":21},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:42:57.756Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/7f5d18135fc51012b249eb3852c19f6595f118ab.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a8efe5af6816de3fbde475fd7d4f2f187da25337.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/a8efe5af6816de3fbde475fd7d4f2f187da25337.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/dd722369927fea9653441d479189ec4fd68864a5.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/d8079320f4582adca9a1fa50d6ebbe4ff1428053.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":22},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:43:09.317Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/9f3df80a2cf5fc37a3ee2c2d5c11ebc86c540178.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f5b6198541fac48e3f4b5abce6e4bf99a749c1f7.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/f5b6198541fac48e3f4b5abce6e4bf99a749c1f7.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/410e563da085e88390fa1bda55d0dd1d4ca664c2.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ef440ad9d2b1fa125cf24d232ea803589f6573e9.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":23},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-18T08:43:20.844Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/b8bbf075af13936fd9923ea6c749a2dec83641cd.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5feca0c6b21545cb850e20df0eb98df4a6bee3d9.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/5feca0c6b21545cb850e20df0eb98df4a6bee3d9.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
