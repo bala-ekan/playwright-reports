@@ -1,0 +1,319 @@
+<testsuites id="" name="" tests="76" failures="0" skipped="10" errors="0" time="251.02314794921875">
+<testsuite name="api/account.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-api" tests="2" failures="0" skipped="2" time="0.117" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-api" tests="9" failures="0" skipped="0" time="2.772" errors="0">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="0.772">
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="0.412">
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="0.331">
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.184">
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.278">
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="0.313">
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.175">
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.157">
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="0.15">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="14.695" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="10.976">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="3.719">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-chromium" tests="4" failures="0" skipped="0" time="19.983" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="4.337">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="6.233">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="5.493">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="3.92">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-chromium" tests="1" failures="0" skipped="1" time="0.065" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="7.22" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="4.057">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="3.163">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="17.032" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="11.706">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="5.326">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-firefox" tests="4" failures="0" skipped="0" time="29.186" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="10.049">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="7.318">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="5.867">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="5.952">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-firefox" tests="1" failures="0" skipped="1" time="0.025" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="7.64" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="5.779">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.861">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="25.353" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="19.489">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="5.864">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-webkit" tests="4" failures="0" skipped="0" time="32.651" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="7.589">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="9.709">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="9.994">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="5.359">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-webkit" tests="1" failures="0" skipped="1" time="0.061" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="8.252" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="5.07">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="3.182">
+</testcase>
+</testsuite>
+<testsuite name="api/account.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-api" tests="2" failures="0" skipped="2" time="0.114" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-api" tests="9" failures="0" skipped="0" time="6.82" errors="0">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="1.255">
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="1.189">
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="0.821">
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.803">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/1812d5dd247d0e92d4f86b41171173fc6da530b4.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/1634dd0c6a8f5981e388938d0b307367506d0361.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.667">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/131156f857c4678abbd56f33657469754f74c9dd.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/17c6cdbf4831d8f523ce7cb275737f521d5452c3.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="0.53">
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.754">
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.462">
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="0.339">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="12.198" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="8.623">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="3.575">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-chromium" tests="4" failures="0" skipped="0" time="15.792" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="5.873">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="4.945">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="3.026">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="1.948">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-chromium" tests="1" failures="0" skipped="1" time="0.026" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="3.25" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="1.906">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.344">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="32.961" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="22.399">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="10.562">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-firefox" tests="4" failures="0" skipped="0" time="47.767" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="13.399">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="13.797">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="12.146">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="8.425">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-firefox" tests="1" failures="0" skipped="1" time="0.142" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="14.337" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="8.527">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="5.81">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-webkit" tests="2" failures="0" skipped="0" time="33.032" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="25.452">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="7.58">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-webkit" tests="4" failures="0" skipped="0" time="65.491" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="12.073">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="13.631">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="32.775">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/68e0408092e08f692e40afa8aaa0b1ff198de413.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/14aae839684394e945c3649fde661e1336a43ff1.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/77f5727b572f06d93e1a1d8ff603bb567cfbc55b.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c1e8018ce5f5002d39b6c7c5e2ee5e36379cf573.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="7.012">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-webkit" tests="1" failures="0" skipped="1" time="0.073" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-24T09:15:11.423Z" hostname="qa-webkit" tests="2" failures="0" skipped="0" time="17.907" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="12.425">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="5.482">
+</testcase>
+</testsuite>
+</testsuites>
