@@ -1,0 +1,3292 @@
+{
+  "status": "failed",
+  "startedAt": "2026-12-29T09:54:24.899Z",
+  "durationMs": 333931.1809082031,
+  "total": 76,
+  "passed": 53,
+  "failed": 8,
+  "flaky": 5,
+  "skipped": 10,
+  "environment": {
+    "name": "demo",
+    "node": "v24.24.0",
+    "platform": "linux",
+    "branch": "main",
+    "commit": "dfb93dc80d99",
+    "run": "38",
+    "workers": 24
+  },
+  "errors": [
+    "Test matrix: failure. Inspect the corresponding GitHub Actions job for details."
+  ],
+  "tests": [
+    {
+      "title": "int-api › api/account.spec.ts › created account can authenticate and is cleaned up",
+      "project": "int-api",
+      "file": "api/account.spec.ts",
+      "line": 2,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 69,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 69,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/0-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/account.spec.ts › created account can be deleted and no longer authenticates",
+      "project": "int-api",
+      "file": "api/account.spec.ts",
+      "line": 11,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 41,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 41,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/1-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › products have unique IDs and include the reference product",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 4,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 567,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 567,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/2-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › brands are available",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 14,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 211,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 211,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/3-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › search returns matching products",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 262,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 262,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/4-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › search without a term returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 465,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 465,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/5-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › unsupported product method returns application code 405",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 33,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 558,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 558,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/6-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login without email returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 40,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 551,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 551,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/7-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login without password returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 48,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 950,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 950,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/8-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login with unknown credentials returns application code 404",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 56,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 954,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 954,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/9-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › unknown product search returns an empty collection",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 64,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1124,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1124,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/10-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 6900,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 6900,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/11-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 2232,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2232,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/12-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4508,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4508,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/13-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4004,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4004,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/14-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3732,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3732,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/15-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 2369,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2369,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/16-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-chromium",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 44,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 44,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/17-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 2239,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2239,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/18-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1056,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1056,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/19-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 20508,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 20508,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/20-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 10642,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 10642,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/21-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 11309,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 11309,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/22-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 26777,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 22117,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('.features_items .productinfo p')\nTimeout: 10000ms\n\u001b[32m- Expected  - 3\u001b[39m\n\u001b[31m+ Received  + 1\u001b[39m\n\n\u001b[32m- Array [\u001b[39m\n\u001b[32m-   \"Blue Top\",\u001b[39m\n\u001b[32m- ]\u001b[39m\n\u001b[31m+ Array []\u001b[39m\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" locator('.features_items .productinfo p') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for locator('.features_items .productinfo p')\u001b[22m\n\u001b[2m    23 × locator resolved to 0 elements\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:15:45"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/23-0-0-b6bcfa3744765f96a2c81896c2dcb35cdeb7e634.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/23-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/23-0-2-80e47ebd81bbe2b49d48b9c8b63a8658ee7ef628.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/23-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/23-0-4-228aaa736645f27ac4c306b65b0db0a0d319a187.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/23-0-5-6b25a157cf4e96a6eba45998dab59cdb9c996924.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 4660,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/23-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 14476,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 14476,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/24-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 6409,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 6409,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/25-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-firefox",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 120,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 120,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/26-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 5969,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5969,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/27-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3708,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3708,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/28-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 24968,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 24968,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/29-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7834,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7834,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/30-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 12323,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 12323,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/31-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 36515,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 25627,
+          "errors": [
+            "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#submit_search')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"submit_search\" class=\"btn btn-default btn-lg\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:15:26\n    at Element.click (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:13:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:31:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/32-0-0-35cad6dc995985301de9eaa1eb3ed8308795f92c.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/32-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/32-0-2-2a921688e9e4220ca8f0f4f920b463e3adbc91f1.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/32-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/32-0-4-daf7181f5a6df00df7adf4e7518fa41e3cc52d15.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/32-0-5-0fab12ba8281ca281bf7339e45edacb65a5e8a1c.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 10888,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/32-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 34964,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 28201,
+          "errors": [
+            "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#submit_search')\u001b[22m\n\u001b[2m    - locator resolved to <button type=\"button\" id=\"submit_search\" class=\"btn btn-default btn-lg\">…</button>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\u001b[2m    - element is visible, enabled and stable\u001b[22m\n\u001b[2m    - scrolling into view if needed\u001b[22m\n\u001b[2m    - done scrolling\u001b[22m\n\u001b[2m    - performing click action\u001b[22m\n\u001b[2m    - click action done\u001b[22m\n\u001b[2m    - waiting for scheduled navigations to finish\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:15:26\n    at Element.click (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:13:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:31:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/33-0-0-ac947f801655afe58fa13aa46534e67bb12ee029.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/33-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/33-0-2-d195325d8bf2b7090b29d3ee3ae24ab49a6f9f46.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/33-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/33-0-4-2d5d86ba70cce83f350fb74787786d4352d1842f.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/33-0-5-429a22d746f1326ed87e3cf5e8a516370380c138.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 6763,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/33-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4928,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4928,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/34-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-webkit",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 52,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 52,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/35-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 8936,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 8936,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/36-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4705,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4705,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/37-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/account.spec.ts › created account can authenticate and is cleaned up",
+      "project": "qa-api",
+      "file": "api/account.spec.ts",
+      "line": 2,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 72,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 72,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/38-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/account.spec.ts › created account can be deleted and no longer authenticates",
+      "project": "qa-api",
+      "file": "api/account.spec.ts",
+      "line": 11,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 33,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 33,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/39-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › products have unique IDs and include the reference product",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 4,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1150,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1150,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/40-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › brands are available",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 14,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1009,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1009,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/41-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › search returns matching products",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 761,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 761,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/42-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › search without a term returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 833,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 833,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/43-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › unsupported product method returns application code 405",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 33,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 935,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 935,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/44-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login without email returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 40,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 956,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 956,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/45-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login without password returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 48,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 595,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 595,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/46-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login with unknown credentials returns application code 404",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 56,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 403,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 403,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/47-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › unknown product search returns an empty collection",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 64,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1061,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1061,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/48-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 9224,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 9224,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/49-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4656,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4656,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/50-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 5316,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5316,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/51-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 18891,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 16106,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/52-0-0-ec35b04a9b4b58329c52754308d3d761e7ba2475.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/52-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/52-0-2-987cb4bfb559fdb8d9b371a0206e685369c47eba.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/52-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/52-0-4-d632439e6da9944dd926f85659cfef0ed38942b0.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/52-0-5-53f88a7b958c126b6333d24a28c063096b31349c.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 2785,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/52-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3456,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3456,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/53-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3804,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3804,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/54-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-chromium",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 9,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 9,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/55-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 3442,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3442,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/56-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1464,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1464,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/57-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 38928,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 27546,
+          "errors": [
+            "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'View Cart', exact: true })\u001b[22m\n\n    at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:27:8)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/58-0-0-aaf7ab21590426ee49c1cba970c21d72dbd98a1a.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/58-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/58-0-2-04c7ded5999bcd8f25acbde89cf8522ec686a204.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/58-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/58-0-4-c7723c939a9aa1e2aac7322c8b8cb8c212cbb20f.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/58-0-5-cd14fc43ff39127b0ec8ef4725b8ca4d7cce0a04.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 11382,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/58-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 11156,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 11156,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/59-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 12041,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 12041,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/60-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 13697,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 13697,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/61-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 13657,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 13657,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/62-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 5391,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5391,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/63-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-firefox",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 29,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 29,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/64-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 9668,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 9668,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/65-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4761,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4761,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/66-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 51340,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 18478,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#quantity')\u001b[22m\n\u001b[2m    2 × waiting for \"https://automationexercise.com/product_details/1\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://automationexercise.com/product_details/1\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/67-0-0-0b6e6885eddee38ea5ba393326665501aca8a4cf.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/67-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/67-0-2-b84d05df283c776af32adb82473649aa86a8bea2.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/67-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/67-0-4-da83b3c7db05f7844d9bd2a1c9d06de22a00b3aa.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/67-0-5-39f32ecf89de7c6c88aeebfadac3ac8baebd9099.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 16152,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#quantity')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/67-1-0-db8ebaa9ec98210e72c0ec37c6641a23bf04a976.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/67-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/67-1-2-ea7476ba7b050637527ec78aa6839552d505dd07.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/67-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/67-1-4-3cc3948e90d9d64e62c30b4171307640d8c181ae.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/67-1-5-dea3d0e0128d145cb18b3a781256a559f4d940aa.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 16710,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#quantity')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/67-2-0-fba8fbe425c034674f1d0d7f64242e8f4f34bcbb.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/67-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/67-2-2-99be0c3d6a22b23cfb2466d2aea871f14673e9ef.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/67-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/67-2-4-3e07338b985141fbc7d9a92492de69cde59f2dfa.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/67-2-5-9972bf1b3e0a9ceef8093a3f3dbd8aa38280b803.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 36630,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 13504,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Cart is empty!')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Cart is empty!') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Cart is empty!')\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/view_cart\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/view_cart\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/68-0-0-a1ec77d747c521caeb0010ee88808c9c75be38df.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/68-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/68-0-2-6de9882f276fc8ee83ada447c03572b5afa7e138.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/68-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/68-0-4-5c5c9864fa52dbbd1739bf82d5ae76e87bf74e9a.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/68-0-5-846a20171ff664b2a144c9006e03c506588a05b8.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 11679,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Cart is empty!')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Cart is empty!') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Cart is empty!')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/68-1-0-13eafb7d4b47359c1d8a675b3aa64a0fc9fbf96e.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/68-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/68-1-2-3bd7572ba81eec66a34d096840cf220134376283.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/68-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/68-1-4-4ba1a56b67987780065e9f370877f95a21e39a78.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/68-1-5-32727d40db23ed97139ceb0b2e35d76d737718ef.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 11447,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Cart is empty!')\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Cart is empty!') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Cart is empty!')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/68-2-0-cc83e7e09d0c09e1e54153c3e2c232071bf17292.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/68-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/68-2-2-f0fae87478a5900e78ad36ce00c34182e0911777.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/68-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/68-2-4-2bad9ccda454ac6c74083cdeee0aa09a9daba934.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/68-2-5-0be72a119ff6b577b68731aaf0473ab96b0e3b8e.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 35897,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 13060,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'All Products', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'All Products', exact: true })\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/69-0-0-518971e0d377b4615388caa6f722cbe7c37b0ba3.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/69-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/69-0-2-b6e4493cb5af7239ba36186db4e4361226d54369.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/69-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/69-0-4-18a092f1c55a707065090444e9a62f4d37123402.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/69-0-5-83cde936cd8926c9afe5edbeb133f0b91254e5c0.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 11471,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'All Products', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'All Products', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/69-1-0-eb5425b7dfbe96cb629e9f47f546db7b61113e51.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/69-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/69-1-2-b399c9c31d8fd9368334a384ac8fe08a6796b8fb.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/69-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/69-1-4-a11801006d2390b3d3f8e680089f65eafd1308fa.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/69-1-5-0f5cf967fcd4f2ffa7e1738218a124e8c71fe371.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 11366,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'All Products', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'All Products', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/69-2-0-c67ff18b0d17d0f0227f19c26adb8f6de77caedb.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/69-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/69-2-2-6fd1e13234edaa7aec6011d71875f88edfd02f30.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/69-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/69-2-4-7ae8ffd266d8c93c586e875ffcdca99b0c546ebb.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/69-2-5-9aa5c41ef368fcc8c0003a5a2f4137d64a5ea0a6.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 50687,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 17610,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/70-0-0-9a6189eadab0dd548d035b997e7b89d40d487306.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/70-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/70-0-2-ea4414f3cfa93343118963267762226b292828a7.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/70-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/70-0-4-c62f78bee2bae84c5020c5d3a79b7117c341ce81.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/70-0-5-329f15cd6f02edb4edbc61e716200d719edd7326.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 16848,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/70-1-0-a78de1c6c2fb6e169dfe566adfeed0e05a3acba5.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/70-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/70-1-2-05d505517ca1de0af1ac632a2a707e53cfe72f07.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/70-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/70-1-4-4f8554943aad011d788a595d4eca22565387bfda.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/70-1-5-581e0fe6d2014a62e8c3297ead351db1ae7483fc.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 16229,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\u001b[2m    2 × waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/70-2-0-b78b152b5588fde91300bed4e6d9c76462636f6b.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/70-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/70-2-2-df863424580b32f9c56f93fd2bc3ca5ba21bb5cb.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/70-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/70-2-4-c6e946808d1963f0f6a47e7bf6ea539e346fc706.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/70-2-5-57cfda2b1c47eef0bdc87d3e3b36009518abf21c.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 51586,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 17532,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/71-0-0-fcc49dcadbdc922839aee1380d6e7e70d832d7be.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/71-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/71-0-2-b368e42817637f4ededed033ee188aca78bf2f61.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/71-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/71-0-4-171c1cf44be5a7bb1c32c00c030ac7bacaa04529.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/71-0-5-06677c3f549fb2bebb91ab107741d1f2ff046fea.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 17791,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\u001b[2m    2 × waiting for \"https://automationexercise.com/products\" navigation to finish...\u001b[22m\n\u001b[2m      - navigated to \"https://automationexercise.com/products\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/71-1-0-77c863a79276844b218b85d48067b4562d5f2d79.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/71-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/71-1-2-4b2fb54ab54f5ddc36594a7bdac17067609f0f0e.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/71-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/71-1-4-5d579a62aaab85ce3f2557c25477524699b26a9d.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/71-1-5-629dbae8ec7ada2c51bc596ffff66c7c9abbf304.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 16263,
+          "errors": [
+            "TimeoutError: locator.fill: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByPlaceholder('Search Product')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26\n    at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)\n    at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/71-2-0-b4712f4079c71c33abe2884b85d69f6f71b0ed18.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/71-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/71-2-2-7f8315ee95dc70a92291e0e6fcf29dab69fef848.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/71-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/71-2-4-6f6e63682b5e2afd0aa3dcd3415971094419a1e1.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/71-2-5-0e9bb212d0973283075c54e5169ad214de1e15cf.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4160,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 864,
+          "errors": [
+            "ApiError: API decode failure; request=7fa94823-3a6c-45d9-8b0c-ac6a8aa4ab79; HTTP=200\n    at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/72-0-0-bfe17f7c8075a582e75f8564396ade570e8b77c7.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/72-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/72-0-2-72a8d70b50300c2edddc6327cb4f4ed0e8d4065f.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/72-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/72-0-4-73ca123540578bb0fc4b2d69d70d094487b57811.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/72-0-5-71623da8e6d7ff25d53af41ba3e2c4a2d97fdac1.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 1414,
+          "errors": [
+            "ApiError: API decode failure; request=d307bd8d-8c5f-4f69-92c3-2301eb7092b7; HTTP=200\n    at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/72-1-0-f5a7ec5acc726f3cb8bcfb271fbcf71577a5a512.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/72-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/72-1-2-ff6115ca0a16167d378eeb4059e0f6755b799ef3.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/72-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/72-1-4-f56bdf75e5e29e067fcc41a8a83702fcd9ef9781.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/72-1-5-da8a2605a156c3d173a7bf7b2ec8ec68fb595970.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 1882,
+          "errors": [
+            "ApiError: API decode failure; request=80e858d5-12b3-401d-8dd5-e7abc9e5adbc; HTTP=200\n    at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/72-2-0-4a46981c3ef31a85abd8e3717322edfffbcf5524.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/72-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/72-2-2-58eba8350cf6bdcae8d1ebf5638d5d0cc46b8cc8.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/72-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/72-2-4-08beb4c116970360eaf58598ab00c5191d50f8cd.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/72-2-5-4abadf16c3d070a10b59e3f0c531d66dfe9feba5.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-webkit",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 33,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 33,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/73-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 33202,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 11106,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Login to your account', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Login to your account', exact: true })\u001b[22m\n\u001b[2m    - waiting for \"https://automationexercise.com/login\" navigation to finish...\u001b[22m\n\u001b[2m    - navigated to \"https://automationexercise.com/login\"\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/74-0-0-d2d91341d3f95453d4d0a286ac89443ff679a087.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/74-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/74-0-2-7e1bad96226d009e38bb69efa1ed21a59bdf12da.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/74-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/74-0-4-08b39ee23fbf37e42f2b819d3f9ede470a3dbbf4.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/74-0-5-2a7baadb8c6b5ac46337c1e5d6bd519c31adf1c9.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 11007,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Login to your account', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Login to your account', exact: true })\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/74-1-0-98e8c48d05d25463649d65a661b72675c231a0b1.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/74-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/74-1-2-37f5ca94bcdc6b2b70d26476e6ae901ac0585d51.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/74-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/74-1-4-ced325cea37202b3ea6f4acb92f5e727fb30e35a.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/74-1-5-33087e985a58dc4b6752856f176680368d09f725.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 11089,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { name: 'Login to your account', exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { name: 'Login to your account', exact: true })\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/74-2-0-b1010b11f0b689b128079f2c616a1558095e8a57.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/74-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/74-2-2-b66b558e7c3a5442b7f78d39f5bcd0413c7ee191.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/74-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/74-2-4-ce1fb2b1b8791eaf1186264ccb3612f5230684f8.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/74-2-5-cf86a496513de2918c0f7417424c1ae55d495c9a.zip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "unexpected",
+      "status": "failed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 33229,
+      "attempts": 3,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 11008,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('login-password')\nExpected: \u001b[32m\"password\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('login-password') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('login-password')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/75-0-0-5de64e6637b45a37fb5a0cc9a6028f432b718d81.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/75-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/75-0-2-9cfcd3d816d15a573c9841614413ccb3f645c07e.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/75-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/75-0-4-f5e3f79d331e31473238252f41011c294fd141b4.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/75-0-5-bf7f98ad4a091520a08370881201e6429414e028.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "failed",
+          "durationMs": 10999,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('login-password')\nExpected: \u001b[32m\"password\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('login-password') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('login-password')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/75-1-0-caedfcd4a069420ac14f20d895d3add54ebe5a9b.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/75-1-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/75-1-2-3ed0f963654690c25371d940f223692a1c381ea7.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/75-1-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/75-1-4-51276e2911ebe19b81c47dc82afa7fd8fd9aba74.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/75-1-5-293d37bd08759881993e91d7fe46c061eda849f2.zip"
+            }
+          ]
+        },
+        {
+          "retry": 2,
+          "status": "failed",
+          "durationMs": 11222,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('login-password')\nExpected: \u001b[32m\"password\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('login-password') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('login-password')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/75-2-0-a69cd5c8bccaf22e8ad3d7bffe315adde9e5269a.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/75-2-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/75-2-2-6d1731cfb3ded153ddc627def4cedede24b27c0c.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/75-2-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/75-2-4-8c498be3447900b04307914fff1086a1baef23b6.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/75-2-5-c9165a55ca3bf4edd7333d108edcc5a76d417953.zip"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

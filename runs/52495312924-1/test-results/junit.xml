@@ -1,0 +1,1664 @@
+<testsuites id="" name="" tests="76" failures="4" skipped="10" errors="4" time="333.93118090820315">
+<testsuite name="api/account.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-api" tests="2" failures="0" skipped="2" time="0.11" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-api" tests="9" failures="0" skipped="0" time="5.642" errors="0">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="0.567">
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="0.211">
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="0.262">
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.465">
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.558">
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="0.551">
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.95">
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.954">
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="1.124">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="9.132" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="6.9">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="2.232">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-chromium" tests="4" failures="0" skipped="0" time="14.613" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="4.508">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="4.004">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="3.732">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="2.369">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-chromium" tests="1" failures="0" skipped="1" time="0.044" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-chromium" tests="2" failures="0" skipped="0" time="3.295" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="2.239">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.056">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="31.15" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="20.508">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="10.642">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-firefox" tests="4" failures="0" skipped="0" time="58.971" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="11.309">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="26.777">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/b6bcfa3744765f96a2c81896c2dcb35cdeb7e634.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/80e47ebd81bbe2b49d48b9c8b63a8658ee7ef628.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/228aaa736645f27ac4c306b65b0db0a0d319a187.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6b25a157cf4e96a6eba45998dab59cdb9c996924.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="14.476">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="6.409">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-firefox" tests="1" failures="0" skipped="1" time="0.12" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-firefox" tests="2" failures="0" skipped="0" time="9.677" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="5.969">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="3.708">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="32.802" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="24.968">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="7.834">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-webkit" tests="4" failures="0" skipped="0" time="88.73" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="12.323">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="36.515">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/35cad6dc995985301de9eaa1eb3ed8308795f92c.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2a921688e9e4220ca8f0f4f920b463e3adbc91f1.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/daf7181f5a6df00df7adf4e7518fa41e3cc52d15.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0fab12ba8281ca281bf7339e45edacb65a5e8a1c.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="34.964">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/ac947f801655afe58fa13aa46534e67bb12ee029.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d195325d8bf2b7090b29d3ee3ae24ab49a6f9f46.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2d5d86ba70cce83f350fb74787786d4352d1842f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/429a22d746f1326ed87e3cf5e8a516370380c138.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="4.928">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-webkit" tests="1" failures="0" skipped="1" time="0.052" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="int-webkit" tests="2" failures="0" skipped="0" time="13.641" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="8.936">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="4.705">
+</testcase>
+</testsuite>
+<testsuite name="api/account.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-api" tests="2" failures="0" skipped="2" time="0.105" errors="0">
+<testcase name="created account can authenticate and is cleaned up" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+<testcase name="created account can be deleted and no longer authenticates" classname="api/account.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="api/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-api" tests="9" failures="0" skipped="0" time="7.703" errors="0">
+<testcase name="Catalogue API contracts › products have unique IDs and include the reference product" classname="api/catalog.spec.ts" time="1.15">
+</testcase>
+<testcase name="Catalogue API contracts › brands are available" classname="api/catalog.spec.ts" time="1.009">
+</testcase>
+<testcase name="Catalogue API contracts › search returns matching products" classname="api/catalog.spec.ts" time="0.761">
+</testcase>
+<testcase name="Catalogue API contracts › search without a term returns application code 400" classname="api/catalog.spec.ts" time="0.833">
+</testcase>
+<testcase name="Catalogue API contracts › unsupported product method returns application code 405" classname="api/catalog.spec.ts" time="0.935">
+</testcase>
+<testcase name="Catalogue API contracts › login without email returns application code 400" classname="api/catalog.spec.ts" time="0.956">
+</testcase>
+<testcase name="Catalogue API contracts › login without password returns application code 400" classname="api/catalog.spec.ts" time="0.595">
+</testcase>
+<testcase name="Catalogue API contracts › login with unknown credentials returns application code 404" classname="api/catalog.spec.ts" time="0.403">
+</testcase>
+<testcase name="Catalogue API contracts › unknown product search returns an empty collection" classname="api/catalog.spec.ts" time="1.061">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="13.88" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="9.224">
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="4.656">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-chromium" tests="4" failures="0" skipped="0" time="31.467" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="5.316">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="18.891">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/ec35b04a9b4b58329c52754308d3d761e7ba2475.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/987cb4bfb559fdb8d9b371a0206e685369c47eba.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/d632439e6da9944dd926f85659cfef0ed38942b0.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/53f88a7b958c126b6333d24a28c063096b31349c.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="3.456">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="3.804">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-chromium" tests="1" failures="0" skipped="1" time="0.009" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-chromium" tests="2" failures="0" skipped="0" time="4.906" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="3.442">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="1.464">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="50.084" errors="0">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="38.928">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/aaf7ab21590426ee49c1cba970c21d72dbd98a1a.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/04c7ded5999bcd8f25acbde89cf8522ec686a204.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c7723c939a9aa1e2aac7322c8b8cb8c212cbb20f.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/cd14fc43ff39127b0ec8ef4725b8ca4d7cce0a04.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="11.156">
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-firefox" tests="4" failures="0" skipped="0" time="44.786" errors="0">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="12.041">
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="13.697">
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="13.657">
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="5.391">
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-firefox" tests="1" failures="0" skipped="1" time="0.029" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-firefox" tests="2" failures="0" skipped="0" time="14.429" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="9.668">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="4.761">
+</testcase>
+</testsuite>
+<testsuite name="ui/cart.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-webkit" tests="2" failures="1" skipped="0" time="87.97" errors="1">
+<testcase name="add quantity and remove from isolated cart @smoke @regression" classname="ui/cart.spec.ts" time="51.34">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/0b6e6885eddee38ea5ba393326665501aca8a4cf.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b84d05df283c776af32adb82473649aa86a8bea2.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/da83b3c7db05f7844d9bd2a1c9d06de22a00b3aa.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/39f32ecf89de7c6c88aeebfadac3ac8baebd9099.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/db8ebaa9ec98210e72c0ec37c6641a23bf04a976.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ea7476ba7b050637527ec78aa6839552d505dd07.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3cc3948e90d9d64e62c30b4171307640d8c181ae.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/dea3d0e0128d145cb18b3a781256a559f4d940aa.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/fba8fbe425c034674f1d0d7f64242e8f4f34bcbb.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/99be0c3d6a22b23cfb2466d2aea871f14673e9ef.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3e07338b985141fbc7d9a92492de69cde59f2dfa.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9972bf1b3e0a9ceef8093a3f3dbd8aa38280b803.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/cart.spec.ts:3:1 › add quantity and remove from isolated cart @smoke @regression › Fill quantity 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+        2 × waiting for "https://automationexercise.com/product_details/1" navigation to finish...
+          - navigated to "https://automationexercise.com/product_details/1"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/0b6e6885eddee38ea5ba393326665501aca8a4cf.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b84d05df283c776af32adb82473649aa86a8bea2.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":0},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:55:59.278Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/da83b3c7db05f7844d9bd2a1c9d06de22a00b3aa.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/39f32ecf89de7c6c88aeebfadac3ac8baebd9099.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/39f32ecf89de7c6c88aeebfadac3ac8baebd9099.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/db8ebaa9ec98210e72c0ec37c6641a23bf04a976.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ea7476ba7b050637527ec78aa6839552d505dd07.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":5},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:18.947Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/3cc3948e90d9d64e62c30b4171307640d8c181ae.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/dea3d0e0128d145cb18b3a781256a559f4d940aa.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/dea3d0e0128d145cb18b3a781256a559f4d940aa.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for locator('#quantity')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:23:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/fba8fbe425c034674f1d0d7f64242e8f4f34bcbb.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/99be0c3d6a22b23cfb2466d2aea871f14673e9ef.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70-ade43b19e8292e632729","worker":8},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:35.742Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/3e07338b985141fbc7d9a92492de69cde59f2dfa.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9972bf1b3e0a9ceef8093a3f3dbd8aa38280b803.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/9972bf1b3e0a9ceef8093a3f3dbd8aa38280b803.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="a fresh browser context starts with an empty cart" classname="ui/cart.spec.ts" time="36.63">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/a1ec77d747c521caeb0010ee88808c9c75be38df.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6de9882f276fc8ee83ada447c03572b5afa7e138.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5c5c9864fa52dbbd1739bf82d5ae76e87bf74e9a.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/846a20171ff664b2a144c9006e03c506588a05b8.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/13eafb7d4b47359c1d8a675b3aa64a0fc9fbf96e.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3bd7572ba81eec66a34d096840cf220134376283.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4ba1a56b67987780065e9f370877f95a21e39a78.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/32727d40db23ed97139ceb0b2e35d76d737718ef.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/cc83e7e09d0c09e1e54153c3e2c232071bf17292.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f0fae87478a5900e78ad36ce00c34182e0911777.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2bad9ccda454ac6c74083cdeee0aa09a9daba934.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0be72a119ff6b577b68731aaf0473ab96b0e3b8e.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/cart.spec.ts:19:1 › a fresh browser context starts with an empty cart ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+        - waiting for "https://automationexercise.com/view_cart" navigation to finish...
+        - navigated to "https://automationexercise.com/view_cart"
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a1ec77d747c521caeb0010ee88808c9c75be38df.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/6de9882f276fc8ee83ada447c03572b5afa7e138.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":1},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:55:58.914Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/5c5c9864fa52dbbd1739bf82d5ae76e87bf74e9a.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/846a20171ff664b2a144c9006e03c506588a05b8.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/846a20171ff664b2a144c9006e03c506588a05b8.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/13eafb7d4b47359c1d8a675b3aa64a0fc9fbf96e.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/3bd7572ba81eec66a34d096840cf220134376283.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":4},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:14.440Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/4ba1a56b67987780065e9f370877f95a21e39a78.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/32727d40db23ed97139ceb0b2e35d76d737718ef.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/32727d40db23ed97139ceb0b2e35d76d737718ef.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Cart is empty!')
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Cart is empty!') with timeout 10000ms
+      - waiting for getByText('Cart is empty!')
+
+
+      21 | }) => {
+      22 |   await cartPage.navigate();
+    > 23 |   await expect(cartPage.emptyMessage()).toBeVisible();
+         |                                         ^
+      24 | });
+      25 |
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:23:41
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/cc83e7e09d0c09e1e54153c3e2c232071bf17292.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f0fae87478a5900e78ad36ce00c34182e0911777.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70-fd813c9dbfa3f6db65fa","worker":7},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:27.279Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"f5f17e11a7b0c7b72a70...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/2bad9ccda454ac6c74083cdeee0aa09a9daba934.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/0be72a119ff6b577b68731aaf0473ab96b0e3b8e.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/0be72a119ff6b577b68731aaf0473ab96b0e3b8e.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+<testsuite name="ui/catalog.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-webkit" tests="4" failures="1" skipped="0" time="142.33" errors="3">
+<testcase name="product catalogue is visible @smoke @regression" classname="ui/catalog.spec.ts" time="35.897">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/518971e0d377b4615388caa6f722cbe7c37b0ba3.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b6e4493cb5af7239ba36186db4e4361226d54369.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/18a092f1c55a707065090444e9a62f4d37123402.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/83cde936cd8926c9afe5edbeb133f0b91254e5c0.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/eb5425b7dfbe96cb629e9f47f546db7b61113e51.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b399c9c31d8fd9368334a384ac8fe08a6796b8fb.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a11801006d2390b3d3f8e680089f65eafd1308fa.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0f5cf967fcd4f2ffa7e1738218a124e8c71fe371.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c67ff18b0d17d0f0227f19c26adb8f6de77caedb.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6fd1e13234edaa7aec6011d71875f88edfd02f30.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7ae8ffd266d8c93c586e875ffcdca99b0c546ebb.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9aa5c41ef368fcc8c0003a5a2f4137d64a5ea0a6.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:3:1 › product catalogue is visible @smoke @regression ───────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/518971e0d377b4615388caa6f722cbe7c37b0ba3.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b6e4493cb5af7239ba36186db4e4361226d54369.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":2},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:55:59.223Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/18a092f1c55a707065090444e9a62f4d37123402.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/83cde936cd8926c9afe5edbeb133f0b91254e5c0.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/83cde936cd8926c9afe5edbeb133f0b91254e5c0.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/eb5425b7dfbe96cb629e9f47f546db7b61113e51.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b399c9c31d8fd9368334a384ac8fe08a6796b8fb.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":3},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:13.985Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/a11801006d2390b3d3f8e680089f65eafd1308fa.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/0f5cf967fcd4f2ffa7e1738218a124e8c71fe371.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/0f5cf967fcd4f2ffa7e1738218a124e8c71fe371.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'All Products', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'All Products', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'All Products', exact: true })
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       5 | }) => {
+       6 |   await productsPage.navigate();
+    >  7 |   await expect(productsPage.heading).toBeVisible();
+         |                                      ^
+       8 |   await expect(productsPage.productNames().first()).toBeVisible();
+       9 | });
+      10 | test('search returns matching products @smoke @regression', async ({
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:7:38
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c67ff18b0d17d0f0227f19c26adb8f6de77caedb.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/6fd1e13234edaa7aec6011d71875f88edfd02f30.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-c3a8e7efbd5a4123aacb","worker":6},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:26.400Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/7ae8ffd266d8c93c586e875ffcdca99b0c546ebb.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9aa5c41ef368fcc8c0003a5a2f4137d64a5ea0a6.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/9aa5c41ef368fcc8c0003a5a2f4137d64a5ea0a6.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="search returns matching products @smoke @regression" classname="ui/catalog.spec.ts" time="50.687">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/9a6189eadab0dd548d035b997e7b89d40d487306.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ea4414f3cfa93343118963267762226b292828a7.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c62f78bee2bae84c5020c5d3a79b7117c341ce81.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/329f15cd6f02edb4edbc61e716200d719edd7326.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a78de1c6c2fb6e169dfe566adfeed0e05a3acba5.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/05d505517ca1de0af1ac632a2a707e53cfe72f07.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4f8554943aad011d788a595d4eca22565387bfda.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/581e0fe6d2014a62e8c3297ead351db1ae7483fc.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b78b152b5588fde91300bed4e6d9c76462636f6b.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/df863424580b32f9c56f93fd2bc3ca5ba21bb5cb.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c6e946808d1963f0f6a47e7bf6ea539e346fc706.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/57cfda2b1c47eef0bdc87d3e3b36009518abf21c.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:10:1 › search returns matching products @smoke @regression › Fill product search 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9a6189eadab0dd548d035b997e7b89d40d487306.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ea4414f3cfa93343118963267762226b292828a7.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":9},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:38.552Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/c62f78bee2bae84c5020c5d3a79b7117c341ce81.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/329f15cd6f02edb4edbc61e716200d719edd7326.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/329f15cd6f02edb4edbc61e716200d719edd7326.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a78de1c6c2fb6e169dfe566adfeed0e05a3acba5.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/05d505517ca1de0af1ac632a2a707e53cfe72f07.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":14},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:58.026Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/4f8554943aad011d788a595d4eca22565387bfda.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/581e0fe6d2014a62e8c3297ead351db1ae7483fc.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/581e0fe6d2014a62e8c3297ead351db1ae7483fc.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        2 × waiting for "https://automationexercise.com/products" navigation to finish...
+          - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:14:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b78b152b5588fde91300bed4e6d9c76462636f6b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/df863424580b32f9c56f93fd2bc3ca5ba21bb5cb.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-e39db5b894491a49d8f7","worker":18},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:15.603Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/c6e946808d1963f0f6a47e7bf6ea539e346fc706.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/57cfda2b1c47eef0bdc87d3e3b36009518abf21c.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/57cfda2b1c47eef0bdc87d3e3b36009518abf21c.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="search with no matching product returns no results" classname="ui/catalog.spec.ts" time="51.586">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/fcc49dcadbdc922839aee1380d6e7e70d832d7be.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b368e42817637f4ededed033ee188aca78bf2f61.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/171c1cf44be5a7bb1c32c00c030ac7bacaa04529.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/06677c3f549fb2bebb91ab107741d1f2ff046fea.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/77c863a79276844b218b85d48067b4562d5f2d79.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4b2fb54ab54f5ddc36594a7bdac17067609f0f0e.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/5d579a62aaab85ce3f2557c25477524699b26a9d.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/629dbae8ec7ada2c51bc596ffff66c7c9abbf304.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b4712f4079c71c33abe2884b85d69f6f71b0ed18.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7f8315ee95dc70a92291e0e6fcf29dab69fef848.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6f6e63682b5e2afd0aa3dcd3415971094419a1e1.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/0e9bb212d0973283075c54e5169ad214de1e15cf.zip]]
+]]>
+</system-out>
+<error message="locator.fill: Timeout 15000ms exceeded." type="TimeoutError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:17:1 › search with no matching product returns no results › Fill product search 
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        - waiting for "https://automationexercise.com/products" navigation to finish...
+        - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/fcc49dcadbdc922839aee1380d6e7e70d832d7be.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b368e42817637f4ededed033ee188aca78bf2f61.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":10},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:39.828Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/171c1cf44be5a7bb1c32c00c030ac7bacaa04529.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/06677c3f549fb2bebb91ab107741d1f2ff046fea.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/06677c3f549fb2bebb91ab107741d1f2ff046fea.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+        2 × waiting for "https://automationexercise.com/products" navigation to finish...
+          - navigated to "https://automationexercise.com/products"
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/77c863a79276844b218b85d48067b4562d5f2d79.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/4b2fb54ab54f5ddc36594a7bdac17067609f0f0e.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":15},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:59.646Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/5d579a62aaab85ce3f2557c25477524699b26a9d.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/629dbae8ec7ada2c51bc596ffff66c7c9abbf304.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/629dbae8ec7ada2c51bc596ffff66c7c9abbf304.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    TimeoutError: locator.fill: Timeout 15000ms exceeded.
+    Call log:
+      - waiting for getByPlaceholder('Search Product')
+
+
+       at ../src/core/ui/element.ts:21
+
+      19 |     await test.step(`Fill ${this.name}`, async () => {
+      20 |       this.logger.info('ui.fill', { element: this.name });
+    > 21 |       await this.locator.fill(value);
+         |                          ^
+      22 |     });
+      23 |   }
+      24 | }
+        at /home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:21:26
+        at Element.fill (/home/runner/work/playwright-framework/playwright-framework/src/core/ui/element.ts:19:5)
+        at ProductsPage.search (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/products-page.ts:30:5)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:21:3
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b4712f4079c71c33abe2884b85d69f6f71b0ed18.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7f8315ee95dc70a92291e0e6fcf29dab69fef848.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-74d4a7ac3c111927bdde","worker":19},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:18.310Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/6f6e63682b5e2afd0aa3dcd3415971094419a1e1.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/0e9bb212d0973283075c54e5169ad214de1e15cf.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/0e9bb212d0973283075c54e5169ad214de1e15cf.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+<testcase name="UI product name agrees with API @regression" classname="ui/catalog.spec.ts" time="4.16">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/bfe17f7c8075a582e75f8564396ade570e8b77c7.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/72a8d70b50300c2edddc6327cb4f4ed0e8d4065f.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/73ca123540578bb0fc4b2d69d70d094487b57811.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/71623da8e6d7ff25d53af41ba3e2c4a2d97fdac1.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f5a7ec5acc726f3cb8bcfb271fbcf71577a5a512.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ff6115ca0a16167d378eeb4059e0f6755b799ef3.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f56bdf75e5e29e067fcc41a8a83702fcd9ef9781.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/da8a2605a156c3d173a7bf7b2ec8ec68fb595970.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4a46981c3ef31a85abd8e3717322edfffbcf5524.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/58eba8350cf6bdcae8d1ebf5638d5d0cc46b8cc8.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/08beb4c116970360eaf58598ab00c5191d50f8cd.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/4abadf16c3d070a10b59e3f0c531d66dfe9feba5.zip]]
+]]>
+</system-out>
+<error message="API decode failure; request=7fa94823-3a6c-45d9-8b0c-ac6a8aa4ab79; HTTP=200" type="ApiError">
+<![CDATA[  [qa-webkit] › ui/catalog.spec.ts:24:1 › UI product name agrees with API @regression ──────────────
+
+    ApiError: API decode failure; request=7fa94823-3a6c-45d9-8b0c-ac6a8aa4ab79; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bfe17f7c8075a582e75f8564396ade570e8b77c7.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/72a8d70b50300c2edddc6327cb4f4ed0e8d4065f.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":11},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:53.064Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/73ca123540578bb0fc4b2d69d70d094487b57811.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/71623da8e6d7ff25d53af41ba3e2c4a2d97fdac1.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/71623da8e6d7ff25d53af41ba3e2c4a2d97fdac1.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=d307bd8d-8c5f-4f69-92c3-2301eb7092b7; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/f5a7ec5acc726f3cb8bcfb271fbcf71577a5a512.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/ff6115ca0a16167d378eeb4059e0f6755b799ef3.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":12},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:54.733Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/f56bdf75e5e29e067fcc41a8a83702fcd9ef9781.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/da8a2605a156c3d173a7bf7b2ec8ec68fb595970.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/da8a2605a156c3d173a7bf7b2ec8ec68fb595970.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    ApiError: API decode failure; request=80e858d5-12b3-401d-8dd5-e7abc9e5adbc; HTTP=200
+
+       at ../src/core/api/api-client.ts:57
+
+      55 |         payload = await response.json();
+      56 |       } catch {
+    > 57 |         throw new ApiError('decode', requestId, response.status);
+         |               ^
+      58 |       }
+      59 |       const parsed = operation.schema.safeParse(payload);
+      60 |       if (!parsed.success)
+        at ApiClient.execute (/home/runner/work/playwright-framework/playwright-framework/src/core/api/api-client.ts:57:15)
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/catalog.spec.ts:28:24
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/4a46981c3ef31a85abd8e3717322edfffbcf5524.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/58eba8350cf6bdcae8d1ebf5638d5d0cc46b8cc8.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61e-17fbe4c08a0edbc2aa28","worker":13},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:56:57.813Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"41bbe9a7b3643222e61...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/08beb4c116970360eaf58598ab00c5191d50f8cd.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/4abadf16c3d070a10b59e3f0c531d66dfe9feba5.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/4abadf16c3d070a10b59e3f0c531d66dfe9feba5.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</error>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.authenticated.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-webkit" tests="1" failures="0" skipped="1" time="0.033" errors="0">
+<testcase name="Provisioned account session › signs in and signs out of an API-provisioned account" classname="ui/login.authenticated.spec.ts">
+<properties>
+<property name="skip" value="Demo account mutation is disabled">
+</property>
+</properties>
+<skipped>
+</skipped>
+</testcase>
+</testsuite>
+<testsuite name="ui/login.spec.ts" timestamp="2026-12-29T10:00:26.347Z" hostname="qa-webkit" tests="2" failures="2" skipped="0" time="66.431" errors="0">
+<testcase name="Authentication › rejects unknown credentials" classname="ui/login.spec.ts" time="33.202">
+<properties>
+<property name="scenario" value="Automation Exercise test case 3">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/d2d91341d3f95453d4d0a286ac89443ff679a087.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/7e1bad96226d009e38bb69efa1ed21a59bdf12da.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/08b39ee23fbf37e42f2b819d3f9ede470a3dbbf4.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/2a7baadb8c6b5ac46337c1e5d6bd519c31adf1c9.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/98e8c48d05d25463649d65a661b72675c231a0b1.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/37f5ca94bcdc6b2b70d26476e6ae901ac0585d51.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ced325cea37202b3ea6f4acb92f5e727fb30e35a.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/33087e985a58dc4b6752856f176680368d09f725.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b1010b11f0b689b128079f2c616a1558095e8a57.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/b66b558e7c3a5442b7f78d39f5bcd0413c7ee191.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/ce1fb2b1b8791eaf1186264ccb3612f5230684f8.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/cf86a496513de2918c0f7417424c1ae55d495c9a.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toBeVisible() failed" type="expect.toBeVisible">
+<![CDATA[  [qa-webkit] › ui/login.spec.ts:3:3 › Authentication › rejects unknown credentials @regression @smoke › Arrange: open the sign-in form 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+        - waiting for "https://automationexercise.com/login" navigation to finish...
+        - navigated to "https://automationexercise.com/login"
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/d2d91341d3f95453d4d0a286ac89443ff679a087.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/7e1bad96226d009e38bb69efa1ed21a59bdf12da.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":16},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:01.249Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/08b39ee23fbf37e42f2b819d3f9ede470a3dbbf4.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/2a7baadb8c6b5ac46337c1e5d6bd519c31adf1c9.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/2a7baadb8c6b5ac46337c1e5d6bd519c31adf1c9.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/98e8c48d05d25463649d65a661b72675c231a0b1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/37f5ca94bcdc6b2b70d26476e6ae901ac0585d51.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":17},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:12.986Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/ced325cea37202b3ea6f4acb92f5e727fb30e35a.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/33087e985a58dc4b6752856f176680368d09f725.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/33087e985a58dc4b6752856f176680368d09f725.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('heading', { name: 'Login to your account', exact: true })
+    Expected: visible
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('heading', { name: 'Login to your account', exact: true }) with timeout 10000ms
+      - waiting for getByRole('heading', { name: 'Login to your account', exact: true })
+
+
+      13 |       await test.step('Arrange: open the sign-in form', async () => {
+      14 |         await loginPage.navigate();
+    > 15 |         await expect(loginPage.heading).toBeVisible();
+         |                                         ^
+      16 |       });
+      17 |       await test.step('Act: submit credentials for a unique nonexistent account', async () => {
+      18 |         await loginPage.signIn(invalidCredentials);
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:15:41
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:13:7
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b1010b11f0b689b128079f2c616a1558095e8a57.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/b66b558e7c3a5442b7f78d39f5bcd0413c7ee191.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c4-c2c9cd6b239f1c7297b3","worker":20},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:24.701Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/ce1fb2b1b8791eaf1186264ccb3612f5230684f8.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/cf86a496513de2918c0f7417424c1ae55d495c9a.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/cf86a496513de2918c0f7417424c1ae55d495c9a.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+<testcase name="Authentication › masks the password input" classname="ui/login.spec.ts" time="33.229">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../all-blob-reports/resources/5de64e6637b45a37fb5a0cc9a6028f432b718d81.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/9cfcd3d816d15a573c9841614413ccb3f645c07e.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/f5e3f79d331e31473238252f41011c294fd141b4.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/bf7f98ad4a091520a08370881201e6429414e028.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/caedfcd4a069420ac14f20d895d3add54ebe5a9b.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/3ed0f963654690c25371d940f223692a1c381ea7.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/51276e2911ebe19b81c47dc82afa7fd8fd9aba74.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/293d37bd08759881993e91d7fe46c061eda849f2.zip]]
+
+[[ATTACHMENT|../all-blob-reports/resources/a69cd5c8bccaf22e8ad3d7bffe315adde9e5269a.png]]
+
+[[ATTACHMENT|../all-blob-reports/resources/6d1731cfb3ded153ddc627def4cedede24b27c0c.webm]]
+
+[[ATTACHMENT|../all-blob-reports/resources/8c498be3447900b04307914fff1086a1baef23b6.md]]
+
+[[ATTACHMENT|../all-blob-reports/resources/c9165a55ca3bf4edd7333d108edcc5a76d417953.zip]]
+]]>
+</system-out>
+<failure message="expect(locator).toHaveAttribute(expected) failed" type="expect.toHaveAttribute">
+<![CDATA[  [qa-webkit] › ui/login.spec.ts:26:3 › Authentication › masks the password input @regression ──────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/5de64e6637b45a37fb5a0cc9a6028f432b718d81.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/9cfcd3d816d15a573c9841614413ccb3f645c07e.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":21},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:32.435Z"}
+    {"context":{"project":"qa-webkit","retry":0,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/f5e3f79d331e31473238252f41011c294fd141b4.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/bf7f98ad4a091520a08370881201e6429414e028.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/bf7f98ad4a091520a08370881201e6429414e028.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/caedfcd4a069420ac14f20d895d3add54ebe5a9b.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/3ed0f963654690c25371d940f223692a1c381ea7.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":22},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:44.036Z"}
+    {"context":{"project":"qa-webkit","retry":1,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/51276e2911ebe19b81c47dc82afa7fd8fd9aba74.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/293d37bd08759881993e91d7fe46c061eda849f2.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/293d37bd08759881993e91d7fe46c061eda849f2.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Retry #2 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(locator).toHaveAttribute(expected) failed
+
+    Locator: getByTestId('login-password')
+    Expected: "password"
+    Timeout: 10000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toHaveAttribute" getByTestId('login-password') with timeout 10000ms
+      - waiting for getByTestId('login-password')
+
+
+      26 |   test('masks the password input', async ({ loginPage }) => {
+      27 |     await loginPage.navigate();
+    > 28 |     await expect(loginPage.password.locator).toHaveAttribute(
+         |                                              ^
+      29 |       'type',
+      30 |       'password',
+      31 |     );
+        at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/a69cd5c8bccaf22e8ad3d7bffe315adde9e5269a.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #3: video (video/webm) ──────────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/6d1731cfb3ded153ddc627def4cedede24b27c0c.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #4: structured-log (text/plain) ─────────────────────────────────────────────────────
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c4-acd9f774404ebe4fa766","worker":23},"event":"test.started","level":"info","message":"test.started","metadata":{},"timestamp":"2026-12-29T09:57:55.646Z"}
+    {"context":{"project":"qa-webkit","retry":2,"testId":"25217b8bb4316ea872c...
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ../all-blob-reports/resources/8c498be3447900b04307914fff1086a1baef23b6.md
+
+    attachment #6: trace (application/zip) ─────────────────────────────────────────────────────────
+    ../all-blob-reports/resources/c9165a55ca3bf4edd7333d108edcc5a76d417953.zip
+    Usage:
+
+        npx playwright show-trace ../all-blob-reports/resources/c9165a55ca3bf4edd7333d108edcc5a76d417953.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+</testcase>
+</testsuite>
+</testsuites>
