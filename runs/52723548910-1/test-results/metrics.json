@@ -1,0 +1,2396 @@
+{
+  "status": "failed",
+  "startedAt": "2026-12-30T09:43:24.650Z",
+  "durationMs": 310031.7229003906,
+  "total": 76,
+  "passed": 62,
+  "failed": 0,
+  "flaky": 4,
+  "skipped": 10,
+  "environment": {
+    "name": "demo",
+    "node": "v24.24.0",
+    "platform": "linux",
+    "branch": "main",
+    "commit": "dfb93dc80d99",
+    "run": "39",
+    "workers": 24
+  },
+  "errors": [
+    "Test matrix: failure. Inspect the corresponding GitHub Actions job for details."
+  ],
+  "tests": [
+    {
+      "title": "int-api › api/account.spec.ts › created account can authenticate and is cleaned up",
+      "project": "int-api",
+      "file": "api/account.spec.ts",
+      "line": 2,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 39,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 39,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/0-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/account.spec.ts › created account can be deleted and no longer authenticates",
+      "project": "int-api",
+      "file": "api/account.spec.ts",
+      "line": 11,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 35,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 35,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/1-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › products have unique IDs and include the reference product",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 4,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 441,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 441,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/2-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › brands are available",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 14,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 279,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 279,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/3-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › search returns matching products",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 224,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 224,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/4-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › search without a term returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 219,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 219,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/5-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › unsupported product method returns application code 405",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 33,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 191,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 191,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/6-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login without email returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 40,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 177,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 177,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/7-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login without password returns application code 400",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 48,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 119,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 119,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/8-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › login with unknown credentials returns application code 404",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 56,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 161,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 161,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/9-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-api › api/catalog.spec.ts › Catalogue API contracts › unknown product search returns an empty collection",
+      "project": "int-api",
+      "file": "api/catalog.spec.ts",
+      "line": 64,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 264,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 264,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/10-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 5127,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5127,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/11-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 2281,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2281,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/12-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4087,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4087,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/13-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3599,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3599,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/14-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3756,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3756,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/15-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3748,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3748,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/16-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-chromium",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 19,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 19,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/17-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 3342,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3342,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/18-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-chromium › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 1408,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 1408,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/19-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 22090,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 22090,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/20-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 11776,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 11776,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/21-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 12007,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 12007,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/22-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 15573,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 15573,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/23-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 13650,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 13650,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/24-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 8480,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 8480,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/25-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-firefox",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 80,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 80,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/26-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 7641,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7641,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/27-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-firefox › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 6277,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 6277,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/28-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 57984,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 44495,
+          "errors": [
+            "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#product-1').locator('.cart_quantity_delete')\u001b[22m\n\u001b[2m    - locator resolved to <a data-product-id=\"1\" class=\"cart_quantity_delete\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\n    at CartPage.remove (/home/runner/work/playwright-framework/playwright-framework/src/features/cart/ui/cart-page.ts:17:57)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:15:18"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/29-0-0-68af077ffeffddd4ad8092131a8a29b89ca846e3.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/29-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/29-0-2-69e89a861ee023205d2044291291063eb69dae83.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/29-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/29-0-4-efd18695237f7ca20ed552047acc9fa4bd18c39f.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/29-0-5-1cfa1cd86068c2a3f69a067aaaf974185297c97d.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 13489,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/29-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "int-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 8727,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 8727,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/30-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 12845,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 12845,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/31-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 14438,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 14438,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/32-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 21798,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 21798,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/33-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "int-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7186,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7186,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/34-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "int-webkit",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 30,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 30,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/35-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "int-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 20359,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 20359,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/36-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "int-webkit › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "int-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7292,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7292,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/37-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/account.spec.ts › created account can authenticate and is cleaned up",
+      "project": "qa-api",
+      "file": "api/account.spec.ts",
+      "line": 2,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 154,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 154,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/38-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/account.spec.ts › created account can be deleted and no longer authenticates",
+      "project": "qa-api",
+      "file": "api/account.spec.ts",
+      "line": 11,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 44,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 44,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/39-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › products have unique IDs and include the reference product",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 4,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 589,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 589,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/40-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › brands are available",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 14,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 432,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 432,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/41-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › search returns matching products",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 389,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 389,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/42-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › search without a term returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 183,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 183,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/43-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › unsupported product method returns application code 405",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 33,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 311,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 311,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/44-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login without email returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 40,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 175,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 175,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/45-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login without password returns application code 400",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 48,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 357,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 357,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/46-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › login with unknown credentials returns application code 404",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 56,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 189,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 189,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/47-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-api › api/catalog.spec.ts › Catalogue API contracts › unknown product search returns an empty collection",
+      "project": "qa-api",
+      "file": "api/catalog.spec.ts",
+      "line": 64,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 368,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 368,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/48-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 9755,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 9755,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/49-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-chromium",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3387,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3387,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/50-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 5512,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5512,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/51-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7439,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7439,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/52-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 5862,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 5862,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/53-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-chromium",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 3589,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 3589,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/54-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-chromium",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 25,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 25,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/55-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 4073,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4073,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/56-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-chromium › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-chromium",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 2970,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 2970,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/57-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 16845,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 16845,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/58-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-firefox",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 8481,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 8481,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/59-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 11253,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 11253,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/60-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 8405,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 8405,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/61-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 6427,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 6427,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/62-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-firefox",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7350,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7350,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/63-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-firefox",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 17,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 17,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/64-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 19033,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 15250,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Your email or password is incorrect!', { exact: true })\nExpected: visible\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Your email or password is incorrect!', { exact: true }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Your email or password is incorrect!', { exact: true })\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:21:39\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:20:7"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/65-0-0-43ea1ea8dd318f330834f2a6f3cf2c488b51804d.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/65-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/65-0-2-0530d092a7958111dba12d629aa8e3b341bb19ec.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/65-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/65-0-4-9844936d0ce6e89bac7d17978ea7217c51571075.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/65-0-5-4706274a2e316cb0786ceef7353aabe0862cc93e.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 3783,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/65-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-firefox › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-firefox",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 14252,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 11226,
+          "errors": [
+            "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByTestId('login-password')\nExpected: \u001b[32m\"password\"\u001b[39m\nTimeout: 10000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" getByTestId('login-password') with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByTestId('login-password')\u001b[22m\n\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts:28:46"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/66-0-0-d260bbc306648f942102a5d063dd5722b6473c2f.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/66-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/66-0-2-2aae77be0198b38606206a0ddb795d84b932400b.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/66-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/66-0-4-516938f45b39a79379296b29386cb5ada4cd3d62.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/66-0-5-a71c282ce21dbc9abca2b8af8d00a57b1e0b2713.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 3026,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/66-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/cart.spec.ts › add quantity and remove from isolated cart @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 3,
+      "outcome": "flaky",
+      "status": "flaky",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 30997,
+      "attempts": 2,
+      "results": [
+        {
+          "retry": 0,
+          "status": "failed",
+          "durationMs": 24201,
+          "errors": [
+            "TimeoutError: locator.click: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'View Cart', exact: true })\u001b[22m\n\u001b[2m    - locator resolved to <a href=\"/view_cart\">…</a>\u001b[22m\n\u001b[2m  - attempting click action\u001b[22m\n\u001b[2m    - waiting for element to be visible, enabled and stable\u001b[22m\n\n    at ProductDetailPage.add (/home/runner/work/playwright-framework/playwright-framework/src/features/catalog/ui/product-detail-page.ts:27:8)\n    at /home/runner/work/playwright-framework/playwright-framework/tests/ui/cart.spec.ts:8:3"
+          ],
+          "attachments": [
+            {
+              "name": "screenshot",
+              "contentType": "image/png",
+              "href": "dashboard-assets/67-0-0-3b74b972eea85130d910fc4888a251c0779c3063.png"
+            },
+            {
+              "name": "browser-diagnostics",
+              "contentType": "application/json",
+              "href": "dashboard-assets/67-0-1-browser-diagnostics"
+            },
+            {
+              "name": "video",
+              "contentType": "video/webm",
+              "href": "dashboard-assets/67-0-2-da77f458fe65f18f24c5225d1271b721dd4ad501.webm"
+            },
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/67-0-3-structured-log"
+            },
+            {
+              "name": "error-context",
+              "contentType": "text/markdown",
+              "href": "dashboard-assets/67-0-4-ffb2b6ec62130fd45f2e586c97ef5f4c9cf6019d.md"
+            },
+            {
+              "name": "trace",
+              "contentType": "application/zip",
+              "href": "dashboard-assets/67-0-5-28ffa0386269f4fd01165d9c7a7ddf421940b0f9.zip"
+            }
+          ]
+        },
+        {
+          "retry": 1,
+          "status": "passed",
+          "durationMs": 6796,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/67-1-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/cart.spec.ts › a fresh browser context starts with an empty cart",
+      "project": "qa-webkit",
+      "file": "ui/cart.spec.ts",
+      "line": 19,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4342,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4342,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/68-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › product catalogue is visible @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 6765,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 6765,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/69-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › search returns matching products @smoke @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 10,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 9988,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 9988,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/70-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › search with no matching product returns no results",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 17,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 9178,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 9178,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/71-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/catalog.spec.ts › UI product name agrees with API @regression",
+      "project": "qa-webkit",
+      "file": "ui/catalog.spec.ts",
+      "line": 24,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 7500,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7500,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/72-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.authenticated.spec.ts › Provisioned account session › signs in and signs out of an API-provisioned account",
+      "project": "qa-webkit",
+      "file": "ui/login.authenticated.spec.ts",
+      "line": 3,
+      "outcome": "skipped",
+      "status": "skipped",
+      "expectedStatus": "skipped",
+      "annotations": [
+        {
+          "type": "skip",
+          "description": "Demo account mutation is disabled",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/src/fixtures/domain.fixture.ts",
+            "line": 26,
+            "column": 24
+          }
+        }
+      ],
+      "durationMs": 20,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "skipped",
+          "durationMs": 20,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/73-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.spec.ts › Authentication › rejects unknown credentials",
+      "project": "qa-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 3,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [
+        {
+          "type": "scenario",
+          "description": "Automation Exercise test case 3",
+          "location": {
+            "file": "/home/runner/work/playwright-framework/playwright-framework/tests/ui/login.spec.ts",
+            "line": 3,
+            "column": 3
+          }
+        }
+      ],
+      "durationMs": 7659,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 7659,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/74-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "qa-webkit › ui/login.spec.ts › Authentication › masks the password input",
+      "project": "qa-webkit",
+      "file": "ui/login.spec.ts",
+      "line": 26,
+      "outcome": "expected",
+      "status": "passed",
+      "expectedStatus": "passed",
+      "annotations": [],
+      "durationMs": 4319,
+      "attempts": 1,
+      "results": [
+        {
+          "retry": 0,
+          "status": "passed",
+          "durationMs": 4319,
+          "errors": [],
+          "attachments": [
+            {
+              "name": "structured-log",
+              "contentType": "text/plain",
+              "href": "dashboard-assets/75-0-0-structured-log"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
